@@ -1,6 +1,6 @@
 # Ordinal-Aware Deep Learning for Diabetic Retinopathy Grading
 
-> Master's thesis project — five-class diabetic-retinopathy (DR) severity grading
+> Thesis project — five-class diabetic-retinopathy (DR) severity grading
 > from retinal fundus photographs, with an **ordinal-aware supervised contrastive**
 > method (**OrdSupCon**), a strong regularisation recipe, model ensembling, and a
 > clinical-grade evaluation including uncertainty and explainability.
